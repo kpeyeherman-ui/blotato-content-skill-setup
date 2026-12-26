@@ -1,0 +1,1 @@
+# blotato-content-skill-setup
