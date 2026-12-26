@@ -1,3 +1,6 @@
 *.plugin
 .env*
 node_modules/
+data/
+__pycache__/
+.pytest_cache/

@@ -8,6 +8,10 @@ A Claude plugin for making short videos and posting them to Instagram and Facebo
 
 Brand assets, videos and captions live in a private Google Drive folder named `Content Hub`, not in this repository.
 
+## Quant projects
+
+Separate from the plugin: six Python projects in [`quant-projects`](quant-projects), with results.
+
 ## Build the plugin file
 
 ```bash
