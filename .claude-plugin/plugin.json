@@ -1,6 +1,6 @@
 {
   "name": "blotato-content",
-  "version": "1.2.0",
-  "description": "Create a video here, then publish it to Instagram and Facebook through Blotato or directly through Meta's API. Bundles Blotato's official content skills (MIT).",
+  "version": "1.3.0",
+  "description": "Plan product tests with a per-product brain and sub-agents, then create a video and publish it to Instagram and Facebook through Blotato or directly through Meta's API. Bundles Blotato's official content skills (MIT).",
   "license": "MIT"
 }
