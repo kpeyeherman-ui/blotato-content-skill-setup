@@ -23,11 +23,13 @@ Look in the conversation first, then ask for everything missing in one message: 
 
 ## 2. Make the video (skip if a clip exists)
 
+The user's standing rule: most videos must be super high quality and extremely realistic, passing for real phone footage. Read `references/realism-bar.md` before writing any prompt: add its prompt locks to every prompt and run its ship check on every clip.
+
 - Reference clip to recreate: use `ai-video-automation-workflow`.
 - Full product launch: use `video-creation`.
-- Otherwise: Higgsfield, vertical 9:16, 720p. Show the credit estimate and get a yes before generating.
+- Otherwise: Higgsfield, vertical 9:16, the most realistic current model (check `models_explore`; never a flash, lite or fast variant). Generate at 720p, then upscale the final to 1080p. Show the credit estimate, upscale included, and get a yes before generating.
 
-Never upscale unless asked. Show the finished clip, and keep its direct HTTPS file URL: the publishing APIs fetch the video from it. A share page or a local path won't work.
+One take per shot. A clip that fails the ship check goes back to the user with what failed and the price of one re-roll. Show the finished clip, and keep its direct HTTPS file URL: the publishing APIs fetch the video from it. A share page or a local path won't work.
 
 ## 3. Write the caption
 
