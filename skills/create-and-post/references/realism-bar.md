@@ -5,15 +5,14 @@ realistic". Every clip has to pass for real phone footage. If it looks generated
 
 This adds to the TASTE brain in `a-to-z-content-creation`, it doesn't replace it. The format (structure, hook,
 length, POV hands or a talking creator) comes from the brief and TASTE. How real the picture looks comes from here.
+The three references use two different formats and look equally real: realism is a separate layer from format.
 
 ## References
 
-Both were posted on 2027-01-01 by two different brow-kit accounts: same product type, same format.
+### R1: brow stencil in the kitchen (Instagram reel Dhq1XH5PrP9, 2027-01-01)
 
-### R1: brow stencil in the kitchen (Instagram reel Dhq1XH5PrP9)
-
-About 9.7k likes and 380 comments in a day. 16 s, 1152×2048, 60 fps, one take plus one jump cut to the result at
-about 13.5 s (84%). Her own voice, no music, -14.5 LUFS. Average brightness 135/255.
+A brow-kit account, about 9.7k likes and 380 comments in a day. 16 s, 1152×2048, 60 fps, one take plus one jump cut
+to the result at about 13.5 s (84%). Her own voice, no music, -14.5 LUFS. Average brightness 135/255.
 
 | Time | What happens |
 |---|---|
@@ -30,10 +29,10 @@ Seen in frame: a lived-in kitchen (kids' drawings on the fridge, coffee maker, u
 outlet), ceiling downlights, grey zip hoodie, freckles, forehead shine, a gap in her teeth, long acrylic French
 tips, small print on the stencil you can read.
 
-### R2: invisible brows in the bedroom (Instagram reel Dhql35SPL1N)
+### R2: invisible brows in the bedroom (Instagram reel Dhql35SPL1N, 2027-01-01)
 
-433 likes in a day. 15 s, 1080×1920, 60 fps, one take plus one jump cut to the result at about 13.2 s (88%). Her own
-voice, no music, -14.6 LUFS. Average brightness 113/255.
+A second brow-kit account, 433 likes in a day. 15 s, 1080×1920, 60 fps, one take plus one jump cut to the result at
+about 13.2 s (88%). Her own voice, no music, -14.6 LUFS. Average brightness 113/255.
 
 | Time | What happens |
 |---|---|
@@ -50,64 +49,96 @@ Seen in frame: a bedroom with an unmade purple duvet, a white dresser with hair 
 vent, a lamp that blows out to white, a black off-shoulder tee, a messy bun with baby hairs, bare skin with moles
 and dark circles before the makeup.
 
-### What repeats (R1 + R2)
-
+**What R1 and R2 share** (a talking selfie transformation):
 - A talking creator on the front camera, the product already on her face in frame 1.
 - A time-promise hook: `[How I get / Watch me transform] [result] in [under] [15–20] seconds..`
 - One take, with the only cut a jump to the result at 84–88% of the runtime. The work happens on camera.
 - The comment-keyword CTA over the reveal, the last 2–3 s.
 - Voice and room tone, no music, about -14.5 LUFS. 15–16 s. 60 fps.
 
-This is a candidate new structure for TASTE (a talking selfie transformation). TASTE says laws change only when a
-pattern repeats across several references, so add more examples before changing the laws.
+This is a candidate new structure for TASTE. TASTE says laws change only when a pattern repeats across several
+references, so collect more examples before changing the laws.
+
+### R3: teddy storage chair in a girl's bedroom (Instagram reel DhoSqnTxkvZ, 2026-12-31)
+
+A mom account, 218 likes. 13.6 s, 1080×1920, 60 fps, 6.2 Mbps. Six shots of 1.6–2.7 s (cuts at 2.7, 4.4, 6.0, 8.4
+and 10.9 s). Music from frame 1 with no silence, -14.1 LUFS. Average brightness 130/255.
+
+| Time | What happens |
+|---|---|
+| 0–2.7 s | Kneeling on the carpet, she holds up the empty clear bear-shaped chair cover, then starts stuffing plushies in |
+| 2.7–4.4 s | Jump cut: the bottom half is full, she zips a compartment |
+| 4.4–6.0 s | Closer side angle: arms full of plushies, pushing them into the top half |
+| 6.0–8.4 s | Wide: the chair is full and standing; she zips the last section and pats it |
+| 8.4–10.9 s | Her daughter walks up, covers her face, then jumps with excitement; a pink dollhouse beside her |
+| 10.9–13.6 s | New angle facing the window: the daughter curls up asleep-style on the chair (hero) |
+
+Text: hook `Do NOT show this to a girl mom 🥺🧸` (TASTE H3) at the top until the reveal, then the CTA
+`Comment "TEDDY" if you want one 😍👇` in the same place for the last 5 s.
+
+Format: TASTE S1 almost exactly: product in use at 0 s, shots held 1.6–2.7 s, the transformation done by 8.4 s
+(62%), one emotion (girl-mom gift love), a hero held 2.7 s with the keyword CTA.
+
+Seen in frame: a real girl's bedroom (pink gingham bedding, a white bed, a pink dollhouse, sheer curtains, beige
+carpet, a suburban house across the street), soft overcast daylight from the windows, a blue knit jumper and jeans,
+a wedding ring, a real child with curly hair, socks and a big unposed smile. The clear vinyl crinkles, creases and
+reflects the window; the plushies squash against it.
 
 ## Why they read as real (copy the qualities, never the video)
 
 **Camera**
-- Front camera held at arm's length: slight wide-angle, eye level, face and both hands in frame.
-- Handheld: small drifts, the phone gets set up at the start, a hand passes close to the lens and blurs.
-- One take; the only cut is the jump to the result. It feels unedited.
+- A phone, not a film camera. Either held at arm's length on the front camera (R1, R2) or propped still near floor
+  level on a wide lens (R3). Never a gimbal glide, dolly, crane or drone move.
+- Handheld shots drift a little; a hand passes close to the lens and blurs; the phone gets set up at the start.
+- Few cuts, and the ones there are look like a phone edit: jump cuts and a change of angle, no transitions.
 - 60 fps, auto exposure: a lamp or window can blow out to white. Normal phone focus, no cinematic blur.
 
 **Light**
-- Ordinary home light: ceiling downlights or a bedside lamp plus room light. A bit flat, a little shine on the
-  forehead and nose. No beauty light, no rim light, no golden glow. Brightness 113–135 of 255.
+- Only the light the room has: ceiling downlights, a bedside lamp, or soft overcast daylight through sheer curtains.
+  A bit flat, a little shine on skin. No beauty light, no rim light, no golden glow. Brightness 113–135 of 255.
 
-**Person**
-- A real face with flaws: freckles, moles, visible pores, shine, dark circles, a gap in the teeth, baby hairs.
-- Real hands: nails as people really wear them (acrylic French tips, short pink polish), knuckle creases, fingers
-  that press and grip with weight.
-- Everyday clothes (a zip hoodie, an old off-shoulder tee), hoops, a bun.
-- Moves like a person: blinks, glances at the product and back at the lens, talks while working, smiles for real
-  at the end.
+**People**
+- Real faces with flaws: freckles, moles, visible pores, shine, dark circles, a gap in the teeth, baby hairs.
+- Real hands: nails as people really wear them, rings, knuckle creases, fingers that press, grip and zip with weight.
+- Everyday clothes (a zip hoodie, an old tee, a knit jumper and jeans), hair in a bun or a ponytail.
+- They move like people: blink, glance at the product and back, kneel and lean with their weight. Kids react for
+  real (cover their face, jump, flop down), not on cue.
 
 **Place**
-- A lived-in room: kitchen or bedroom, with real clutter (a fridge with drawings, a coffee maker, an unmade bed, a
-  dresser with bottles, a cable, a wall vent). The background stays readable, not blurred away.
+- A lived-in room that fits the audience: a kitchen, a bedroom, a kid's room, with real clutter (a fridge with
+  drawings, a coffee maker, an unmade bed, a dresser with bottles, a cable, a dollhouse, toys on the floor). The
+  background stays readable, not blurred away.
 
 **Product**
-- The real product, small print readable. It bends, it's used physically, and the result builds up on camera.
+- The real product, small print readable. It behaves physically: a stencil bends, vinyl crinkles and reflects,
+  plush squashes, powder builds up. The result builds up on camera.
 
 **Sound**
-- Her voice and room tone. Our default stays music from frame 1 (TASTE) unless the video is a talking creator.
+- Talking creator: her voice and room tone, no music (R1, R2). Everything else: music from frame 1 with no silence
+  (R3, TASTE default). All three sit around -14 to -14.6 LUFS.
 
 ## Prompt locks
 
 Add to every video prompt, on top of the TASTE shot template:
 
 ```
-real phone video, handheld with small natural drifts, ordinary home light with slight natural shine on skin,
-real lived-in home with everyday clutter that stays readable in the background, real skin with visible pores,
-freckles, moles and small flaws, real hands with knuckle creases and natural nails gripping the product with
-weight, natural blinking and eye movement, everyday clothes, unedited continuous take
+real phone video, only the room's own light (ceiling lights, a lamp, or soft overcast window light) with slight
+natural shine on skin, real lived-in home with everyday clutter that stays readable in the background, real skin
+with visible pores, freckles, moles and small flaws, real hands with knuckle creases and natural nails handling the
+product with weight, physically accurate materials (creases, reflections, squash), natural blinking and eye
+movement, everyday clothes, unedited phone footage
 ```
 
-For a talking creator shot, add: `filmed on the front camera of an iPhone held at arm's length, eye level, slight
-wide-angle, auto exposure, speaking naturally to the lens`.
+Then add the camera for the shot:
+- Talking creator: `filmed on the front camera of an iPhone held at arm's length, eye level, slight wide-angle,
+  handheld with small natural drifts, auto exposure, speaking naturally to the lens`.
+- Demo or reaction: `iPhone propped still near floor level, wide lens, static locked-off shot, the person moves
+  through the frame`.
+- POV hands (TASTE law 10): `iPhone held in one hand, POV, small natural shake`.
 
 Negative, added to the TASTE negative: `beauty filter, airbrushed skin, waxy skin, perfectly symmetrical face,
-glowing studio light, cinematic shallow depth of field, heavy colour grade, weightless hands, too-clean empty room,
-frozen stare`.
+glowing studio light, cinematic shallow depth of field, gimbal or drone camera move, heavy colour grade, weightless
+hands, too-clean empty room, posed child, frozen stare`.
 
 ## Ship check (every clip, before the user sees it)
 
@@ -115,8 +146,10 @@ Look at the start, middle and end frames at full size. The clip fails if any of 
 
 - The skin looks smooth, waxy or filtered, or the face is too symmetrical.
 - A hand has the wrong number of fingers, melts, or moves without weight.
-- The product changes shape or its text is garbled.
+- The product changes shape, its text is garbled, or its material doesn't behave (vinyl without creases, plush
+  that doesn't squash).
 - The room looks staged, empty or lit like a studio.
-- The motion floats or loops, or the eyes stare without blinking.
+- The camera glides like a gimbal or drone.
+- The motion floats or loops, the eyes stare without blinking, or a child looks posed.
 
 A clip that fails goes to the user with what failed and the price of one re-roll. No re-roll on our own call.
