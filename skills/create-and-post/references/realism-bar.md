@@ -5,8 +5,8 @@ realistic". Every clip has to pass for real phone footage. If it looks generated
 
 This adds to the TASTE brain in `a-to-z-content-creation`, it doesn't replace it. The format (structure, hook,
 length, POV hands or a talking creator) comes from the brief and TASTE. How real the picture looks comes from here.
-The four references use three different formats (a talking selfie, a demo, a couple's gift moment) and look
-equally real: realism is a separate layer from format.
+The five references use four different formats (a talking selfie, a demo, a couple's gift moment, a problem →
+solution) and look equally real: realism is a separate layer from format.
 
 ## References
 
@@ -113,6 +113,33 @@ bedside lamp in the selfie with slight low-light grain. Fleece pile, sherpa cuff
 a real white cable and controller, acrylic nails, a satin pyjama set, box braids, a real couple who lean on each
 other and laugh at different moments.
 
+### R5: lash shower visor, problem → solution (Instagram reel DfCg-LAxlb6, 2026-10-28)
+
+A lash account, about 17.2k likes. 13.9 s, 1080×1920, 60 fps. Seven shots of 0.7–3.0 s (cuts at 1.5, 2.2, 4.8, 6.0,
+9.0 and 11.7 s) in two places: a dark-tiled shower and a bathroom vanity. Music from frame 1, -14.0 LUFS. Average
+brightness 116/255. Posted about two months before Christmas.
+
+| Time | What happens |
+|---|---|
+| 0–1.5 s | In the shower, rain head on, water pouring over her closed eyes |
+| 1.5–2.2 s | Pumps cleanser into her palm, close to the lens |
+| 2.2–4.8 s | Rubs her face; a lash strip slides off onto her cheek; she opens her wet hands to the lens with the lash in her palm, shocked |
+| 4.8–6.0 s | At the vanity in a white robe and towel turban, holds up a clear face visor |
+| 6.0–9.0 s | Puts it on and settles the band on her forehead |
+| 9.0–11.7 s | Back in the shower, shampooing: water and foam run down the visor, drops bead on it, her lashes stay dry; kiss face |
+| 11.7–13.9 s | At the vanity, takes the visor off; close-up of perfect lashes and a smile (hero) |
+
+Text: TASTE S2 labels only: `The Problem 😭💔` (0–4.8 s), `Vs...` (4.8–9.0 s), `The Solution 🤩💋` (9.0 s to the
+end). The keyword CTA (`Comment "LASH"`) is only in the post caption, not on screen.
+
+Format: TASTE S2 exactly: a believable physical failure, a "Vs" beat, the solution at 65%, a close-up hero.
+
+Seen in frame: a concrete-look tiled shower with black fixtures, a rain head, a niche with bottles, a vanity with
+a mirror and a small decorated tree behind her. Water that streams off her chin, mist from the shower head, drops
+beading on the clear visor, shampoo foam sliding down, wet skin with real highlights. Full glam (lashes, brows,
+gloss) on skin that still has texture. The same gold hoops, ring and nails in every shot, wet or dry. Shower shots
+framed at the collarbone.
+
 ## Why they read as real (copy the qualities, never the video)
 
 **Camera**
@@ -132,6 +159,7 @@ other and laugh at different moments.
 
 **People**
 - Real faces with flaws: freckles, moles, visible pores, shine, dark circles, a gap in the teeth, baby hairs.
+- Full glam is fine (R5): makeup, lashes and gloss, as long as the skin under it keeps its texture and shine.
 - Real hands: nails as people really wear them, rings, knuckle creases, fingers that press, grip and zip with weight.
 - Everyday clothes (a zip hoodie, an old tee, a knit jumper and jeans), hair in a bun or a ponytail.
 - They move like people: blink, glance at the product and back, kneel and lean with their weight. Kids react for
@@ -147,8 +175,13 @@ other and laugh at different moments.
 
 **Product**
 - The real product, small print and embroidery readable. It behaves physically: a stencil bends, vinyl crinkles
-  and reflects, plush squashes, fleece piles, powder builds up, a cable plugs in and a light comes on. The result
-  builds up on camera.
+  and reflects, plush squashes, fleece piles, powder builds up, a cable plugs in and a light comes on. Water
+  streams, beads and foams (R5). The result builds up on camera.
+- The failure in a problem beat is physical and small enough to believe: a lash strip sliding off into a palm.
+
+**Continuity**
+- The same earrings, rings, nails and hair in every shot, even when the place and outfit change (R5 goes shower,
+  vanity, shower, vanity). Any change between shots gives it away.
 
 **Sound**
 - Talking creator: her voice and room tone, no music (R1, R2). Everything else: music from frame 1 with no silence
@@ -176,6 +209,11 @@ Then add the camera for the shot:
   edge of the shot, wide lens, static`.
 - Couple selfie: `front-camera selfie at arm's length, the holder's arm in frame, two people lying close, warm lamp
   light, slight grain`.
+- Shower or water: `water streaming off the chin and running down, mist from the shower head, drops beading on
+  surfaces, foam sliding, wet skin with real highlights, framed at the collarbone`. If a model refuses a shower
+  shot, don't work around its check: switch to a robe or towel wrap.
+
+In every prompt of a multi-shot video, describe the same jewellery, nails and hair word for word.
 
 Negative, added to the TASTE negative: `beauty filter, airbrushed skin, waxy skin, perfectly symmetrical face,
 glowing studio light, cinematic shallow depth of field, gimbal or drone camera move, heavy colour grade, weightless
@@ -192,6 +230,8 @@ Look at the start, middle and end frames at full size. The clip fails if any of 
 - The room looks staged, empty or lit like a studio.
 - The camera glides like a gimbal or drone.
 - A night shot looks bright and clean like daytime, or two people move in sync.
+- Water looks like gel or smoke, drops don't run down, or foam doesn't move.
+- Jewellery, nails or hair change between shots.
 - The motion floats or loops, the eyes stare without blinking, or a child looks posed.
 
 A clip that fails goes to the user with what failed and the price of one re-roll. No re-roll on our own call.
