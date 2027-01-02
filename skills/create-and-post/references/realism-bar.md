@@ -5,7 +5,8 @@ realistic". Every clip has to pass for real phone footage. If it looks generated
 
 This adds to the TASTE brain in `a-to-z-content-creation`, it doesn't replace it. The format (structure, hook,
 length, POV hands or a talking creator) comes from the brief and TASTE. How real the picture looks comes from here.
-The three references use two different formats and look equally real: realism is a separate layer from format.
+The four references use three different formats (a talking selfie, a demo, a couple's gift moment) and look
+equally real: realism is a separate layer from format.
 
 ## References
 
@@ -84,46 +85,82 @@ carpet, a suburban house across the street), soft overcast daylight from the win
 a wedding ring, a real child with curly hair, socks and a big unposed smile. The clear vinyl crinkles, creases and
 reflects the window; the plushies squash against it.
 
+### R4: couple's heated blanket hoodie, Valentine's (Instagram reel DhkGKlSA9a0, 2026-12-30)
+
+About 7.7k likes and 260 comments. 12.7 s, 1080×1920, 60 fps. Seven shots of 1.0–2.4 s (cuts at 1.9, 3.5, 4.5, 5.5,
+7.2, 9.6 and 10.7 s) from three phone angles. Music from frame 1, -14.1 LUFS. Average brightness 102/255 (evening).
+Posted about six weeks before Valentine's Day.
+
+| Time | What happens |
+|---|---|
+| 0–1.9 s | Wide, peeking through the open bedroom door: he pulls a two-person hoodie blanket out of a red gift bag; she covers her mouth |
+| 1.9–3.5 s | Same angle: he unfolds it toward the camera: burgundy "His" half, cream "Hers" half, one shared pocket |
+| 3.5–4.5 s | POV close-up on the bed: her hand plugs the cable into the heater |
+| 4.5–5.5 s | POV: she presses the controller and its lights come on |
+| 5.5–7.2 s | Wide from the window side: they pull it over their heads together; as it drops on, the hook switches to the CTA |
+| 7.2–9.6 s | Selfie lying on a fluffy throw: their hands together in the "Her Hand" / "His Hand" pocket |
+| 9.6–12.7 s | Selfie: eating popcorn, heads together, laughing (hero) |
+
+Text: hook `When he says the gift is for BOTH of us 😭❤️` at the top, then `Comment "LOVE" to get yours 🥺❤️` in the same
+place from about 6.2 s, on the transformation rather than on a cut.
+
+Format: TASTE gift love and relationship meme: product in frame 1, the transformation at about 49%, a cozy
+dream-outcome hero with the keyword CTA held for the last 5 s.
+
+Seen in frame: the edge of the door in the shot, a textured ceiling with a flush ceiling light on, a vanity mirror
+ringed with bulbs, a felt heart garland, rose petals on the carpet, tulips on the nightstand, a TV that's off, a
+bedside lamp in the selfie with slight low-light grain. Fleece pile, sherpa cuffs and crisp embroidery you can read,
+a real white cable and controller, acrylic nails, a satin pyjama set, box braids, a real couple who lean on each
+other and laugh at different moments.
+
 ## Why they read as real (copy the qualities, never the video)
 
 **Camera**
-- A phone, not a film camera. Either held at arm's length on the front camera (R1, R2) or propped still near floor
-  level on a wide lens (R3). Never a gimbal glide, dolly, crane or drone move.
+- A phone, not a film camera: held at arm's length on the front camera (R1, R2, the R4 selfies), propped still on
+  a wide lens near floor level (R3) or peeking through a doorway with the door frame in shot (R4), or POV in one
+  hand for close-ups (R4). Never a gimbal glide, dolly, crane or drone move.
+- One video can mix these angles, as long as every one looks like the same person's phone.
 - Handheld shots drift a little; a hand passes close to the lens and blurs; the phone gets set up at the start.
 - Few cuts, and the ones there are look like a phone edit: jump cuts and a change of angle, no transitions.
 - 60 fps, auto exposure: a lamp or window can blow out to white. Normal phone focus, no cinematic blur.
 
 **Light**
-- Only the light the room has: ceiling downlights, a bedside lamp, or soft overcast daylight through sheer curtains.
-  A bit flat, a little shine on skin. No beauty light, no rim light, no golden glow. Brightness 113–135 of 255.
+- Only the light the room has: ceiling lights left on, a bedside lamp, bulbs round a mirror, or soft overcast
+  daylight through sheer curtains. A bit flat, a little shine on skin. No beauty light, no rim light, no golden
+  glow. Brightness 102–135 of 255.
+- Evening shots stay evening: warm lamps, a little phone grain, not brightened to look like day.
 
 **People**
 - Real faces with flaws: freckles, moles, visible pores, shine, dark circles, a gap in the teeth, baby hairs.
 - Real hands: nails as people really wear them, rings, knuckle creases, fingers that press, grip and zip with weight.
 - Everyday clothes (a zip hoodie, an old tee, a knit jumper and jeans), hair in a bun or a ponytail.
 - They move like people: blink, glance at the product and back, kneel and lean with their weight. Kids react for
-  real (cover their face, jump, flop down), not on cue.
+  real (cover their face, jump, flop down), not on cue. Couples lean on each other and laugh at different moments,
+  never in sync.
 
 **Place**
 - A lived-in room that fits the audience: a kitchen, a bedroom, a kid's room, with real clutter (a fridge with
   drawings, a coffee maker, an unmade bed, a dresser with bottles, a cable, a dollhouse, toys on the floor). The
   background stays readable, not blurred away.
+- Seasonal decor the way people really do it at home (a felt garland, petals, supermarket tulips), posted weeks
+  before the date.
 
 **Product**
-- The real product, small print readable. It behaves physically: a stencil bends, vinyl crinkles and reflects,
-  plush squashes, powder builds up. The result builds up on camera.
+- The real product, small print and embroidery readable. It behaves physically: a stencil bends, vinyl crinkles
+  and reflects, plush squashes, fleece piles, powder builds up, a cable plugs in and a light comes on. The result
+  builds up on camera.
 
 **Sound**
 - Talking creator: her voice and room tone, no music (R1, R2). Everything else: music from frame 1 with no silence
-  (R3, TASTE default). All three sit around -14 to -14.6 LUFS.
+  (R3, R4, TASTE default). All four sit around -14 to -14.6 LUFS.
 
 ## Prompt locks
 
 Add to every video prompt, on top of the TASTE shot template:
 
 ```
-real phone video, only the room's own light (ceiling lights, a lamp, or soft overcast window light) with slight
-natural shine on skin, real lived-in home with everyday clutter that stays readable in the background, real skin
+real phone video, only the room's own light (ceiling lights, a lamp, or soft overcast window light; at night warm
+lamps with slight phone grain) with slight natural shine on skin, real lived-in home with everyday clutter that stays readable in the background, real skin
 with visible pores, freckles, moles and small flaws, real hands with knuckle creases and natural nails handling the
 product with weight, physically accurate materials (creases, reflections, squash), natural blinking and eye
 movement, everyday clothes, unedited phone footage
@@ -135,6 +172,10 @@ Then add the camera for the shot:
 - Demo or reaction: `iPhone propped still near floor level, wide lens, static locked-off shot, the person moves
   through the frame`.
 - POV hands (TASTE law 10): `iPhone held in one hand, POV, small natural shake`.
+- Caught moment: `iPhone propped in the hallway, filming through the half-open door, door frame visible at the
+  edge of the shot, wide lens, static`.
+- Couple selfie: `front-camera selfie at arm's length, the holder's arm in frame, two people lying close, warm lamp
+  light, slight grain`.
 
 Negative, added to the TASTE negative: `beauty filter, airbrushed skin, waxy skin, perfectly symmetrical face,
 glowing studio light, cinematic shallow depth of field, gimbal or drone camera move, heavy colour grade, weightless
@@ -150,6 +191,7 @@ Look at the start, middle and end frames at full size. The clip fails if any of 
   that doesn't squash).
 - The room looks staged, empty or lit like a studio.
 - The camera glides like a gimbal or drone.
+- A night shot looks bright and clean like daytime, or two people move in sync.
 - The motion floats or loops, the eyes stare without blinking, or a child looks posed.
 
 A clip that fails goes to the user with what failed and the price of one re-roll. No re-roll on our own call.
